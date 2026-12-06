@@ -1,44 +1,20 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="invoice-generator — make an invoice in minutes, print it as a PDF" width="100%" />
-</p>
+![invoice-generator — make an invoice in minutes, print it as a PDF](assets/banner.svg)
 
-<p align="center">
-  <b>🚀 Try the live demo — <a href="https://smabdulmueid97.github.io/invoice-generator/">See it in action</a></b>
-</p>
+**🚀 Try the live demo — [See it in action](https://smabdulmueid97.github.io/invoice-generator/)**
 
-<p align="center">
-  <a href="https://smabdulmueid97.github.io/invoice-generator/"><img alt="Live demo" src="https://img.shields.io/badge/demo-live-brightgreen?style=flat-square" /></a>
-  <a href="https://github.com/smabdulmueid97/invoice-generator"><img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-HTML%20%2B%20CSS-yellow?style=flat-square" /></a>
-  <a href="https://github.com/smabdulmueid97/invoice-generator/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/smabdulmueid97/invoice-generator?style=flat-square" /></a>
-</p>
+[![Live demo](https://img.shields.io/badge/demo-live-brightgreen?style=flat-square)](https://smabdulmueid97.github.io/invoice-generator/) ![JavaScript](https://img.shields.io/badge/JavaScript-HTML%20%2B%20CSS-yellow?style=flat-square) ![License: MIT](https://img.shields.io/github/license/smabdulmueid97/invoice-generator?style=flat-square) ![Stars](https://img.shields.io/github/stars/smabdulmueid97/invoice-generator?style=flat-square)
 
-<h1 align="center">invoice-generator</h1>
+# invoice-generator
 
-<p align="center">
-  A simple invoice generator — <b>no sign-up, no server</b>. Everything runs in your browser.<br />
-  Add line items, set tax and discount, pick a currency, and <b>print / save as PDF</b>.
-</p>
+A simple invoice generator — **no sign-up, no server**. Everything runs in your browser.
 
-<p align="center">
-  <a href="https://smabdulmueid97.github.io/invoice-generator/">🔗 Live demo</a> •
-  <a href="#-what-it-does">Features</a> •
-  <a href="#-use-it">Use it</a> •
-  <a href="#-layout">Layout</a>
-</p>
+Add line items, set tax and discount, pick a currency, and **print / save as PDF**.
+
+🔗 **Live demo: https://smabdulmueid97.github.io/invoice-generator/**
+
+Install • Features • Use it • Rules • Layout
 
 ---
-
-## ✨ What it does
-
-| Feature | Detail |
-|---|---|
-| Line items | Add / remove items — quantity × price auto-calculates |
-| Tax & discount | Tax % and discount % applied to the total |
-| Currencies | BDT ৳, USD $, EUR €, GBP £, INR ₹ |
-| Invoice details | Invoice number, invoice date & due date |
-| Preview | Live preview as you type |
-| Export | Print / Save as PDF (browser print), or download as HTML |
-| Reset | Clear the form and start over |
 
 ```mermaid
 flowchart LR
@@ -48,11 +24,31 @@ flowchart LR
     D --> E[Print / Save as PDF]
 ```
 
-## 🚀 Use it
+## 🚀 Install (30 seconds)
 
-Open the live demo, or open `index.html` in a browser — no build step, no install.
+```
+git clone https://github.com/smabdulmueid97/invoice-generator.git
+cd invoice-generator
+open index.html
+```
 
-**[https://smabdulmueid97.github.io/invoice-generator/](https://smabdulmueid97.github.io/invoice-generator/)**
+No build step, no install, no dependencies. Open the live demo, or open `index.html` in a browser.
+
+## ✨ What it does
+
+| Feature | Detail |
+| --- | --- |
+| Line items | Add / remove items — quantity × price auto-calculates |
+| Tax & discount | Tax % and discount % applied to the total |
+| Currencies | BDT ৳, USD $, EUR €, GBP £, INR ₹ |
+| Invoice details | Invoice number, invoice date & due date |
+| Preview | Live preview as you type |
+| Export | Print / Save as PDF (browser print), or download as HTML |
+| Reset | Clear the form and start over |
+
+## 💬 Use it
+
+**https://smabdulmueid97.github.io/invoice-generator/**
 
 1. Fill in the invoice number, dates, and client details.
 2. Add line items — totals update automatically.
@@ -61,15 +57,24 @@ Open the live demo, or open `index.html` in a browser — no build step, no inst
 
 Nothing leaves your browser — there is no server and no account.
 
+## 🛑 Rules
+
+- Nothing leaves your browser — no server, no account, no tracking.
+- Totals update as you type: quantity × price per line, tax % and discount % on the total.
+- Five currencies built in: BDT ৳, USD $, EUR €, GBP £, INR ₹.
+- Export is the browser print dialog (Print / Save as PDF) or download as HTML.
+
 ## 🗂️ Layout
 
 ```
-index.html      # page structure
-styles.css      # styling + print styles
-app.js          # invoice logic
-README.md       # this file
+index.html         # page structure
+styles.css         # styling + print styles
+app.js             # invoice logic
+assets/banner.svg  # README banner
+README.md          # this file
+LICENSE            # MIT
 ```
 
 ## License
 
-No `LICENSE` file in this repo yet — add one to set the terms.
+MIT — see `LICENSE`.
